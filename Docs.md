@@ -1,5 +1,3 @@
-# lmath - Documentation
-
 **Current version**: _v0.4.1-public.2_ (the documentation is current for this version).
 
 ### Description
